@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-15T18:19Z",
+  "period": {
+    "start": "2020-01-01",
+    "end": "2026-12-15"
+  },
+  "presentation": {
+    "title": "NiqLab Engineering",
+    "intro": "Engineering activity behind NiqLab, an independent product lab. Most of this work lives in private repositories, so this page publishes **aggregated metadata only**."
+  },
+  "provenance": {
+    "tool": "niqstats",
+    "version": "0.1.0rc1",
+    "branches": "all",
+    "repositories_attempted": 20,
+    "repositories_complete": 20,
+    "completeness": "complete",
+    "api_requests": 165,
+    "branches_reused_from_cache": 44
+  },
+  "repositories": {
+    "owned": {
+      "value": 32,
+      "status": "verified",
+      "method": "repositories owned by the account, excluding any the owner withheld"
+    },
+    "owned_private": {
+      "value": 30,
+      "status": "verified",
+      "method": "owned, private"
+    },
+    "owned_public": {
+      "value": 2,
+      "status": "verified",
+      "method": "owned, public"
+    },
+    "owned_forks": {
+      "value": 2,
+      "status": "verified",
+      "method": "owned forks"
+    },
+    "included": {
+      "value": 20,
+      "status": "verified",
+      "method": "allowlisted repositories counted here"
+    },
+    "included_private": {
+      "value": 20,
+      "status": "verified",
+      "method": "allowlisted, private"
+    }
+  },
+  "commits": {
+    "authored": {
+      "value": 1666,
+      "status": "verified",
+      "method": "all branches, deduplicated by SHA"
+    },
+    "total_in_included": {
+      "value": 1778,
+      "status": "verified",
+      "method": "all branches, deduplicated by SHA; all authors"
+    },
+    "automated": {
+      "value": 15,
+      "status": "verified",
+      "method": "bots and excluded agent accounts"
+    }
+  },
+  "pull_requests": {
+    "authored": {
+      "value": 2,
+      "status": "verified",
+      "method": "authored in included repositories"
+    },
+    "authored_merged": {
+      "value": null,
+      "status": "withheld",
+      "method": "withheld by owner policy"
+    },
+    "total_in_included": {
+      "value": 2,
+      "status": "verified",
+      "method": "all human authors; bots excluded"
+    }
+  },
+  "releases": {
+    "value": null,
+    "status": "withheld",
+    "method": "withheld by owner policy"
+  },
+  "contributors": {
+    "value": 2,
+    "status": "verified",
+    "method": "distinct human commit authors (accounts or emails) since period start; automation excluded"
+  },
+  "external": {
+    "commits": {
+      "value": null,
+      "status": "withheld",
+      "method": "withheld by owner policy"
+    },
+    "pull_requests": {
+      "value": null,
+      "status": "withheld",
+      "method": "withheld by owner policy"
+    },
+    "pull_requests_merged": {
+      "value": null,
+      "status": "withheld",
+      "method": "withheld by owner policy"
+    },
+    "repositories": {
+      "value": null,
+      "status": "withheld",
+      "method": "withheld by owner policy"
+    }
+  },
+  "activity": {
+    "30d": {
+      "authored_commits": {
+        "value": 53,
+        "status": "verified",
+        "method": "all branches, deduplicated by SHA"
+      },
+      "authored_prs": {
+        "value": 1,
+        "status": "verified",
+        "method": "pull requests opened"
+      },
+      "active_repositories": {
+        "value": 3,
+        "status": "verified",
+        "method": "repositories with authored commits"
+      }
+    },
+    "90d": {
+      "authored_commits": {
+        "value": 177,
+        "status": "verified",
+        "method": "all branches, deduplicated by SHA"
+      },
+      "authored_prs": {
+        "value": 2,
+        "status": "verified",
+        "method": "pull requests opened"
+      },
+      "active_repositories": {
+        "value": 7,
+        "status": "verified",
+        "method": "repositories with authored commits"
+      }
+    },
+    "365d": {
+      "authored_commits": {
+        "value": 1666,
+        "status": "verified",
+        "method": "all branches, deduplicated by SHA"
+      },
+      "authored_prs": {
+        "value": 2,
+        "status": "verified",
+        "method": "pull requests opened"
+      },
+      "active_repositories": {
+        "value": 19,
+        "status": "verified",
+        "method": "repositories with authored commits"
+      }
+    }
+  },
+  "monthly": [
+    {
+      "month": "2026-03",
+      "own": 71,
+      "external": null
+    },
+    {
+      "month": "2026-04",
+      "own": 674,
+      "external": null
+    },
+    {
+      "month": "2026-05",
+      "own": 370,
+      "external": null
+    },
+    {
+      "month": "2026-06",
+      "own": 28,
+      "external": null
+    },
+    {
+      "month": "2026-07",
+      "own": 191,
+      "external": null
+    },
+    {
+      "month": "2026-08",
+      "own": 78,
+      "external": null
+    },
+    {
+      "month": "2026-09",
+      "own": 102,
+      "external": null
+    },
+    {
+      "month": "2026-10",
+      "own": 66,
+      "external": null
+    },
+    {
+      "month": "2026-11",
+      "own": 58,
+      "external": null
+    },
+    {
+      "month": "2026-12",
+      "own": 28,
+      "external": null
+    }
+  ],
+  "languages": {
+    "method": "bytes",
+    "status": "verified",
+    "coverage": {
+      "repositories_with_data": 20,
+      "repositories_total": 20
+    },
+    "items": [
+      {
+        "name": "TypeScript",
+        "value": 6574159,
+        "share": 0.4562
+      },
+      {
+        "name": "Python",
+        "value": 6418265,
+        "share": 0.4453
+      },
+      {
+        "name": "Swift",
+        "value": 614748,
+        "share": 0.0427
+      },
+      {
+        "name": "PLpgSQL",
+        "value": 256979,
+        "share": 0.0178
+      },
+      {
+        "name": "JavaScript",
+        "value": 210654,
+        "share": 0.0146
+      },
+      {
+        "name": "CSS",
+        "value": 161866,
+        "share": 0.0112
+      },
+      {
+        "name": "HTML",
+        "value": 89853,
+        "share": 0.0062
+      },
+      {
+        "name": "Shell",
+        "value": 77576,
+        "share": 0.0054
+      },
+      {
+        "name": "Makefile",
+        "value": 4146,
+        "share": 0.0003
+      },
+      {
+        "name": "Ruby",
+        "value": 2701,
+        "share": 0.0002
+      },
+      {
+        "name": "Dockerfile",
+        "value": 1143,
+        "share": 0.0001
+      }
+    ]
+  },
+  "projects": [
+    {
+      "display_name": "EdgeNiq",
+      "description": "Real-time market intelligence, quantitative analytics and AI-assisted trading research platform.",
+      "status": "unverified",
+      "stack": [
+        "Python",
+        "TypeScript"
+      ],
+      "url": null,
+      "includes_private": true,
+      "authored_commits": {
+        "value": 776,
+        "status": "verified",
+        "method": "all branches, deduplicated by SHA"
+      },
+      "releases": {
+        "value": null,
+        "status": "withheld",
+        "method": "withheld by owner policy"
+      }
+    },
+    {
+      "display_name": "DropZone Studio",
+      "description": "Digital media management and client delivery platform for photographers and creative professionals.",
+      "status": "unverified",
+      "stack": [
+        "JavaScript"
+      ],
+      "url": null,
+      "includes_private": true,
+      "authored_commits": {
+        "value": 95,
+        "status": "verified",
+        "method": "all branches, deduplicated by SHA"
+      },
+      "releases": {
+        "value": null,
+        "status": "withheld",
+        "method": "withheld by owner policy"
+      }
+    },
+    {
+      "display_name": "SightNiq",
+      "description": "AI-powered visual assistance and accessibility platform with real-time environmental awareness.",
+      "status": "unverified",
+      "stack": [
+        "TypeScript",
+        "Python"
+      ],
+      "url": null,
+      "includes_private": true,
+      "authored_commits": {
+        "value": 151,
+        "status": "verified",
+        "method": "all branches, deduplicated by SHA"
+      },
+      "releases": {
+        "value": null,
+        "status": "withheld",
+        "method": "withheld by owner policy"
+      }
+    },
+    {
+      "display_name": "Hey&",
+      "description": "Context-aware AI keyboard and writing assistant for mobile devices.",
+      "status": "unverified",
+      "stack": [
+        "Swift"
+      ],
+      "url": null,
+      "includes_private": true,
+      "authored_commits": {
+        "value": 35,
+        "status": "verified",
+        "method": "all branches, deduplicated by SHA"
+      },
+      "releases": {
+        "value": null,
+        "status": "withheld",
+        "method": "withheld by owner policy"
+      }
+    },
+    {
+      "display_name": "Wick Whisper",
+      "description": "Mobile-first financial market analytics and trading companion.",
+      "status": "unverified",
+      "stack": [
+        "Swift"
+      ],
+      "url": null,
+      "includes_private": true,
+      "authored_commits": {
+        "value": 16,
+        "status": "verified",
+        "method": "all branches, deduplicated by SHA"
+      },
+      "releases": {
+        "value": null,
+        "status": "withheld",
+        "method": "withheld by owner policy"
+      }
+    },
+    {
+      "display_name": "Wuffli",
+      "description": "Computer vision-powered canine recognition application.",
+      "status": "unverified",
+      "stack": [
+        "TypeScript"
+      ],
+      "url": null,
+      "includes_private": true,
+      "authored_commits": {
+        "value": 64,
+        "status": "verified",
+        "method": "all branches, deduplicated by SHA"
+      },
+      "releases": {
+        "value": null,
+        "status": "withheld",
+        "method": "withheld by owner policy"
+      }
+    },
+    {
+      "display_name": "PulseNiq",
+      "description": "Rust-based event processing, infrastructure monitoring and real-time alerting toolkit.",
+      "status": "planned",
+      "stack": [
+        "Rust"
+      ],
+      "url": null,
+      "includes_private": false,
+      "authored_commits": {
+        "value": null,
+        "status": "unavailable",
+        "method": "no repository"
+      },
+      "releases": {
+        "value": null,
+        "status": "withheld",
+        "method": "withheld by owner policy"
+      }
+    },
+    {
+      "display_name": "SyncNiq",
+      "description": "Developer infrastructure for API reliability, data synchronization and automated validation.",
+      "status": "planned",
+      "stack": [],
+      "url": null,
+      "includes_private": false,
+      "authored_commits": {
+        "value": null,
+        "status": "unavailable",
+        "method": "no repository"
+      },
+      "releases": {
+        "value": null,
+        "status": "withheld",
+        "method": "withheld by owner policy"
+      }
+    }
+  ]
+}

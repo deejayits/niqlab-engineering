@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 248" width="760" height="248" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">Language distribution</title><desc id="d">TypeScript: 45.6%; Python: 44.5%; Swift: 4.3%; PLpgSQL: 1.8%; JavaScript: 1.5%; CSS: 1.1%; Other: 1.2%</desc>
+<rect width="760" height="248" rx="6" fill="#0d1117"/>
+<text x="16" y="22" font-size="14" font-weight="600" fill="#efefef">Language distribution</text>
+<text x="16" y="38" font-size="11" fill="#9c9c9c">share of source bytes (GitHub Linguist) · includes private repositories</text>
+<text x="110" y="68" font-size="12" text-anchor="end" fill="#efefef">TypeScript</text>
+<path d="M120.0,56.0H596.0Q600.0,56.0 600.0,60.0V68.0Q600.0,72.0 596.0,72.0H120.0Z" fill="#338ced"/>
+<text x="608.0" y="68" font-size="11" fill="#9c9c9c">45.6%</text>
+<text x="110" y="94" font-size="12" text-anchor="end" fill="#efefef">Python</text>
+<path d="M120.0,82.0H584.6Q588.6,82.0 588.6,86.0V94.0Q588.6,98.0 584.6,98.0H120.0Z" fill="#338ced"/>
+<text x="596.6" y="94" font-size="11" fill="#9c9c9c">44.5%</text>
+<text x="110" y="120" font-size="12" text-anchor="end" fill="#efefef">Swift</text>
+<path d="M120.0,108.0H160.9Q164.9,108.0 164.9,112.0V120.0Q164.9,124.0 160.9,124.0H120.0Z" fill="#338ced"/>
+<text x="172.9" y="120" font-size="11" fill="#9c9c9c">4.3%</text>
+<text x="110" y="146" font-size="12" text-anchor="end" fill="#efefef">PLpgSQL</text>
+<path d="M120.0,134.0H134.8Q138.8,134.0 138.8,138.0V146.0Q138.8,150.0 134.8,150.0H120.0Z" fill="#338ced"/>
+<text x="146.8" y="146" font-size="11" fill="#9c9c9c">1.8%</text>
+<text x="110" y="172" font-size="12" text-anchor="end" fill="#efefef">JavaScript</text>
+<path d="M120.0,160.0H131.4Q135.4,160.0 135.4,164.0V172.0Q135.4,176.0 131.4,176.0H120.0Z" fill="#338ced"/>
+<text x="143.4" y="172" font-size="11" fill="#9c9c9c">1.5%</text>
+<text x="110" y="198" font-size="12" text-anchor="end" fill="#efefef">CSS</text>
+<path d="M120.0,186.0H127.8Q131.8,186.0 131.8,190.0V198.0Q131.8,202.0 127.8,202.0H120.0Z" fill="#338ced"/>
+<text x="139.8" y="198" font-size="11" fill="#9c9c9c">1.1%</text>
+<text x="110" y="224" font-size="12" text-anchor="end" fill="#efefef">Other</text>
+<path d="M120.0,212.0H128.8Q132.8,212.0 132.8,216.0V224.0Q132.8,228.0 128.8,228.0H120.0Z" fill="#338ced"/>
+<text x="140.8" y="224" font-size="11" fill="#9c9c9c">1.2%</text>
+</svg>
